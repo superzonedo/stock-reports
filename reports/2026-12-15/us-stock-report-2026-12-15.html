@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--up:#2ea043;--up2:#3fb950;--down:#f85149;--down2:#da3633;--accent:#58a6ff;--warn:#d29922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.65;font-size:15px}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:18px 0}
+h1{font-size:26px;margin:0 0 6px}
+h2{font-size:20px;margin:0 0 12px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:8px}
+h3{font-size:16px;margin:18px 0 8px}
+.meta{color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#1f2630;color:var(--muted);font-weight:600}
+.up{color:var(--up2);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--muted)}
+.tag{display:inline-block;background:#1f3a5f;color:#9ecbff;border-radius:999px;padding:3px 12px;margin:3px 4px 3px 0;font-size:13px}
+.note{color:var(--muted);font-size:12.5px}
+.box{background:#0f141b;border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;margin:10px 0}
+.warnbox{border-left-color:var(--warn)}
+ul{padding-left:20px;margin:6px 0}
+.heat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:12px}
+.cell{border-radius:8px;padding:12px;text-align:center}
+.cell .n{font-size:13px;opacity:.9}.cell .v{font-size:20px;font-weight:700}
+.bars{margin-top:12px}
+.bar{display:grid;grid-template-columns:170px 1fr 70px;align-items:center;gap:8px;margin:5px 0;font-size:13px}
+.track{position:relative;height:16px;background:#0f141b;border-radius:4px}
+.track .mid{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line)}
+.fill{position:absolute;top:2px;height:12px;border-radius:3px}
+.g{background:var(--up)}.r{background:var(--down2)}
+.foot{text-align:center;color:var(--muted);font-size:12.5px;margin:24px 0}
+@media (max-width:600px){.bar{grid-template-columns:110px 1fr 60px}section{padding:16px 14px}table{font-size:12.5px}}
+</style>
+<title>美股收盤日報 2026-12-15</title>
+</head>
+<body>
+<div class="wrap">
+
+<section id="s1-cover">
+  <h1>🇺🇸 美股收盤日報｜2026-12-15</h1>
+  <div class="meta">覆蓋交易日：2026-12-14（週一）｜報告生成時間：台北時間 08:00｜資料來源：StockTitan（引 CNBC）、investingLive、MarketAlleys、Bay Area Brief（引 Investopedia／Motley Fool）、CNBC、ChartMill、Business Upturn、Edge Consultancy、Rio Times、TradingKey、Seoul Economic Daily、Reuters 等</div>
+  <div class="meta">本報告由 超中毒（@oiiax88）製作，分享請註明出處</div>
+  <h2 style="margin-top:16px">S1｜今日一句話總結</h2>
+  <p><b>結論：反彈失敗。早盤由晶片與記憶體帶動的反彈在午後全數翻黑，三大指數收跌 1.0%–1.2%，屬於「超跌反彈失敗」型的 risk-off。</b>開盤後 Nasdaq 一度 +1.38%、S&amp;P 500 一度 +0.86%（7,126.60），MU 10:00 一度 +5.7%。午後約 13:00 晶片股與大型銀行同步轉弱，銀行股的賣壓來自市場對全球金融體系遭網路攻擊的擔憂，JPM -2.91%。收盤 S&amp;P 500 <b>-1.15%</b>（6,984.58，失守 7,000）、Nasdaq <b>-1.18%</b>、Dow <b>-1.01%</b>，從日高回落約 640 點。Russell 2000 -0.97%，是相對抗跌的指數，但同樣收黑。盤後 Oracle 財報優於預期，股價上漲；不過常規盤的賣壓說明 AI 融資與升息的雙重疑慮還沒有消化。</p>
+  <div><b>📌 今日市場狀態標籤：</b>
+    <span class="tag">防禦性 risk-off</span><span class="tag">記憶體利好鈍化</span><span class="tag">超跌反彈（失敗）</span>
+  </div>
+  <p class="note">標籤說明：上週四普跌近 3% 後，本週一出現第一次技術性反彈，但反彈在午盤就被賣掉。高開低走、收在接近日低，是空頭格局裡典型的「逢高出貨」訊號。MU 在週四財報前從 +5.7% 翻成 -2.26%，記憶體的利好正在失去推升力道。</p>
+</section>
+
+<section id="s2-index">
+  <h2>S2｜大盤表現總覽</h2>
+  <table>
+    <tr><th>指數</th><th>收盤</th><th>漲跌幅</th><th>日內高低點</th><th>一句話狀態</th></tr>
+    <tr><td>Dow Jones</td><td>48,499.55</td><td class="down">-1.01%（-494.33）</td><td>日高 49,144.18（+0.31%），收盤距日高約 640 點</td><td>銀行股（JPM、BAC、WFC）與 BA -5.44% 拖累</td></tr>
+    <tr><td>S&amp;P 500</td><td>6,984.58</td><td class="down">-1.15%（-81.59）</td><td>日高 7,126.60（+0.86%），回落 142 點</td><td>失守 7,000；12 月至今 -4.90%</td></tr>
+    <tr><td>Nasdaq Composite</td><td>23,308.75</td><td class="down">-1.18%（-279.21）</td><td>日高 23,914.22（+1.38%），回落 605 點</td><td>Nasdaq 100 -1.37%，盤中最高 +1.47%，權值科技股比大盤更弱</td></tr>
+    <tr><td>Russell 2000 / IWM</td><td>2,620.58</td><td class="down">-0.97%</td><td>日高 2,670.14（+0.91%）</td><td>五大指數中跌幅最小，但沒有翻紅</td></tr>
+    <tr><td>SOX 半導體指數</td><td>暫無可靠數據</td><td class="down">iShares 半導體 ETF 跌逾 3%</td><td>暫無可靠數據</td><td>INTC、QCOM、TXN 各跌約 5%，設備股跌逾 4%</td></tr>
+    <tr><td>VIX</td><td>暫無可靠數據</td><td>—</td><td>—</td><td>VIXY ETF +2.34%；不同來源的 VIX 數字彼此矛盾，本報告不採用</td></tr>
+  </table>
+  <p class="note">指數收盤以 StockTitan（引 CNBC 收盤數據）為準；investingLive 的 Dow 收盤為 48,504.86（-494.05），與前者有小幅差異。日內高點來自 investingLive。VIX 方面，一個來源寫 24.61（+5.85%），另一個寫 26.23，但 26.23 其實是上週四（12/10）的收盤值，兩者都不可靠，所以本報告不填。</p>
+  <div class="box">
+    <b>Dow vs Nasdaq：</b>Nasdaq 100（-1.37%）弱於 Dow（-1.01%），資金沒有回流科技，反彈是被晶片股帶頭賣掉的。Dow 的跌幅主要來自銀行股與 BA，不是 rotation 進傳產。<br>
+    <b>小盤：</b>Russell 2000 -0.97%，相對抗跌，但屬於「跌得比較少」，不是領漲。上週 Russell 2000 單週 -4.57%，過熱訊號已經消失，現在比較像是被動跟跌。<br>
+    <b>SOX vs Nasdaq：</b>半導體 ETF 跌逾 3%，Nasdaq 跌 1.18%，<b>半導體明顯拖累</b>，而且是早盤反彈的主力在午後率先翻黑。
+  </div>
+  <div class="card">
+    <div class="heat">
+      <div class="cell" style="background:rgba(218,54,51,.42)"><div class="n">Dow</div><div class="v">-1.01%</div></div>
+      <div class="cell" style="background:rgba(218,54,51,.46)"><div class="n">S&amp;P 500</div><div class="v">-1.15%</div></div>
+      <div class="cell" style="background:rgba(218,54,51,.47)"><div class="n">Nasdaq</div><div class="v">-1.18%</div></div>
+      <div class="cell" style="background:rgba(218,54,51,.52)"><div class="n">Nasdaq 100</div><div class="v">-1.37%</div></div>
+      <div class="cell" style="background:rgba(218,54,51,.40)"><div class="n">Russell 2000</div><div class="v">-0.97%</div></div>
+      <div class="cell" style="background:rgba(218,54,51,.75)"><div class="n">半導體 ETF</div><div class="v">&lt; -3%</div></div>
+    </div>
+    <p class="note">熱力圖顏色深淺代表跌幅大小；半導體只有「跌逾 3%」的描述，所以用下限表示。</p>
+  </div>
+</section>
+
+<section id="s3-recap">
+  <h2>S3｜盤中復盤</h2>
+  <h3>盤前（含亞洲盤連動）</h3>
+  <ul>
+    <li><b>亞洲盤反彈：</b>Kospi +1.32%，收 5,131.25（TradingKey；Trading Economics 寫 +1.92%，兩者有差異）。SK Hynix +2.23%，收 1,191,000 韓元；Samsung -0.23%，收 175,500 韓元。日經 225 漲近 2%，SoftBank 漲近 6%。前一交易日 Samsung -5.89%、SK Hynix -8.12%，兩檔權重在 Kospi 降到 7 個月低點（44.59%）。外資淨買 SK Hynix、淨賣 Samsung 約 9,598 億韓元。TSMC：暫無可靠數據。</li>
+    <li><b>傳導：</b>亞洲記憶體股的超跌反彈確實傳到美股開盤，SPY 盤前 +0.47%，MU 開盤後一度 +5.68%。但這股力量只維持了半天。</li>
+  </ul>
+  <h3>日內轉折點</h3>
+  <ul>
+    <li><b>10:00 前後：</b>科技股領漲，QQQ +1.03%、SPY +0.54%，Nasdaq 盤中最高 +1.38%。</li>
+    <li><b>11:00–13:00：</b>漲幅逐步收斂（11:01 QQQ +0.70%）。約 12:58 CNBC 報導金融與科技股開始拖累大盤；13:03 QQQ -0.70%、SPY -0.69%，完成翻黑。</li>
+    <li><b>先動的板塊：</b>晶片股（NVDA 領跌）與大型銀行。銀行股的賣壓來自市場對全球金融體系遭網路攻擊的擔憂，但報導沒有指出具體事件。同一天 CNBC 有一則關於 P-256 加密（量子運算風險）的報導，<b>沒有來源把它列為銀行下跌的直接原因</b>，這裡只列為背景。</li>
+  </ul>
+  <h3>尾盤與盤後</h3>
+  <ul>
+    <li>尾盤沒有反抽，15:59 SPY -1.11%，收在接近日低。</li>
+    <li>盤後 Oracle 財報優於預期，股價上漲，各來源報的漲幅在 +1.3% 到 +5% 之間。Cloudflare 宣布與一家未具名 AI 公司簽下逾 86 億美元合約，盤後 +4.36%。SPY 盤後約 +0.2%～+0.4%。</li>
+  </ul>
+  <div class="box warnbox"><b>核心驅動判斷：sell the rip（逢高賣出）。</b>開盤的超跌反彈沒有新的基本面催化，只是技術性回補。一碰到晶片股和銀行股的賣壓，買盤就退場。背景有三個：(1) 上週 Nscale 暫停資料中心建設引發的 AI 融資疑慮；(2) Fed 已升息，點陣圖暗示 2027 年還要再升兩次，St. Louis Fed 的 Musalem 也表示還需要「再升幾次」；(3) 週二的 PPI 與週四的 MU 財報都還沒落地，市場不願意在事件前加碼。</div>
+</section>
+
+<section id="s4-macro">
+  <h2>S4｜宏觀環境</h2>
+  <h3>4.1 美債收益率</h3>
+  <table>
+    <tr><th>項目</th><th>最新</th><th>日變化</th><th>含義</th></tr>
+    <tr><td>2Y</td><td>暫無可靠數據</td><td>—</td><td>最近一筆可靠數據是 12/10 的 4.816%（CPI 公布後 +3.1bp）</td></tr>
+    <tr><td>10Y</td><td>約 4.85%–4.86%</td><td class="up">-2～-5bp</td><td>股市下跌時債券有避險買盤；殖利率回落，對科技股估值沒有幫上忙</td></tr>
+    <tr><td>2Y-10Y 利差</td><td>暫無可靠數據</td><td>—</td><td>—</td></tr>
+  </table>
+  <p class="note">10Y 數據：investingLive 寫 4.86%（-2bp），Babypips 與 Rio Times 寫 4.85%（約 -5bp），TheReader 寫 4.84%。<b>判斷：</b>10Y 在 4.85% 附近，殖利率下降但科技股照跌，說明今天的賣壓<b>不是利率推動的</b>，而是 AI 融資與晶片監管（NVDA 出口管制調查）這類個別風險。</p>
+
+  <h3>4.2 Fed 利率路徑預期（雙向追蹤）</h3>
+  <ul>
+    <li><b>政策現況：</b>Fed 在 12/9 升息 1 碼至 4.00%–4.25%；點陣圖中位數顯示 2027 年底為 4.6%，相當於再升約兩碼。</li>
+    <li><b>CME FedWatch（1/27 FOMC）：</b>找不到 12/14 當日的讀數。最近的讀數是 12/10 升息 1 碼概率約 75.8%，12/11 約 69%–71%。<b>降息概率：</b>暫無可靠數據，從市場定價推斷應該很低。</li>
+    <li><b>年內淨變化方向：升息。</b>Musalem 在 12/14 表示要讓通膨回到 2% 還需要「再升幾次」，偏鷹。</li>
+    <li><b>下一個觸發點：</b>12/15 公布的 11 月 PPI（台北時間今晚 21:30）。</li>
+  </ul>
+
+  <h3>4.3 油價與地緣</h3>
+  <table>
+    <tr><th>品種</th><th>價格</th><th>日變化</th></tr>
+    <tr><td>WTI（1 月合約）</td><td>$77.52</td><td class="up">+0.41%</td></tr>
+    <tr><td>Brent（2 月合約）</td><td>$84.78</td><td class="flat">約持平（+0.01%）</td></tr>
+  </table>
+  <p class="note">WTI 採用 Edge Consultancy 的結算數據；Bay Area Brief 寫 +1.5% 至 $77.60，兩者有差異。Brent 持穩的原因是市場預期 2027 年供給過剩（Nation Thailand）。當天沒有找到重大地緣事件報導；油價沒有成為 risk-off 的觸發器，能源板塊也不是今天的主要變數。</p>
+
+  <h3>4.4 其他宏觀資產</h3>
+  <table>
+    <tr><th>資產</th><th>價格</th><th>漲跌幅</th></tr>
+    <tr><td>DXY</td><td>約 105.9</td><td class="up">+0.4%（接近 21 個月高點，已連 7 週上漲）</td></tr>
+    <tr><td>黃金（COMEX 2 月合約）</td><td>$3,689.60</td><td class="down">-1.45%</td></tr>
+    <tr><td>白銀</td><td>—</td><td class="down">-3.6%～-4.3%</td></tr>
+    <tr><td>比特幣</td><td>約 $46,300</td><td class="down">約 -1%～-3%（週末高點 $48,700）</td></tr>
+  </table>
+  <p class="note">強勢美元壓制貴金屬與加密資產。升息預期加上美元走強，所有不生息的資產都承壓，黃金也沒有發揮避險作用。</p>
+
+  <h3>4.5 當日經濟數據</h3>
+  <p>12/14 沒有重要經濟數據公布。11 月 PPI 將在 12/15 08:30 ET 公布。</p>
+</section>
+
+<section id="s5-sector">
+  <h2>S5｜板塊表現</h2>
+  <div class="box warnbox"><b>資料說明：</b>11 大板塊 ETF 的 12/14 <b>收盤</b>漲跌幅沒有找到可靠來源。午盤快照與一篇日期可疑的 ETF Action 文章彼此矛盾（例如 XLU 一邊寫 +1%、一邊寫 -2.5%），依「寧可空白，不可編造」原則，<b>本節不列 11 板塊排名</b>。下面改用可以驗證的板塊代表股與 ETF，呈現當天資金流向。</div>
+  <table>
+    <tr><th>排名</th><th>板塊 / 代表</th><th>ETF / 指標</th><th>當日漲跌幅</th><th>主要驅動</th></tr>
+    <tr><td>—</td><td>公用事業</td><td>XLU</td><td>午盤約 +1%（收盤未確認）</td><td>午盤快照顯示防禦板塊居前；CEG +5.97% 是 S&amp;P 500 漲幅前段</td></tr>
+    <tr><td>—</td><td>能源</td><td>WTI 代理</td><td>油價 +0.4%</td><td>午盤 XLE 約 -0.4%～-0.7%，收盤未確認</td></tr>
+    <tr><td>—</td><td>非必需消費（汽車）</td><td>TSLA</td><td class="up">+3.84%</td><td>Austin 開設兩座 Robotaxi 專用充電站（120 個充電位）</td></tr>
+    <tr><td>—</td><td>醫療保健</td><td>BMY / INCY</td><td class="down">BMY -8.40%</td><td>個股臨床事件主導，漲跌互見（見 S8.4）</td></tr>
+    <tr><td>—</td><td>金融</td><td>JPM / BAC / WFC</td><td class="down">-2.2%～-2.9%</td><td>市場擔憂金融體系遭網路攻擊</td></tr>
+    <tr><td>—</td><td>通訊服務</td><td>META / NFLX</td><td class="down">-4.10% / -4.01%</td><td>沒有找到具體催化消息，跟著大型科技股一起被拋售</td></tr>
+    <tr><td>—</td><td>科技（半導體）</td><td>iShares 半導體 ETF</td><td class="down">&lt; -3%</td><td>NVDA 出口管制調查與 AI 融資疑慮；反彈失敗</td></tr>
+  </table>
+  <div class="card bars">
+    <div class="note">代表性標的當日表現（綠漲紅跌；每 1% 約等於 8% 條長）</div>
+    <div class="bar"><span>CEG（公用/電力）</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:47.8%"></div></div><span class="up">+5.97%</span></div>
+    <div class="bar"><span>TSLA（非必需）</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:30.7%"></div></div><span class="up">+3.84%</span></div>
+    <div class="bar"><span>WTI 原油</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:3.3%"></div></div><span class="up">+0.41%</span></div>
+    <div class="bar"><span>AMZN</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:2.8%"></div></div><span class="up">+0.35%</span></div>
+    <div class="bar"><span>IWM（小盤）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:42.8%;width:7.2%"></div></div><span class="down">-0.91%</span></div>
+    <div class="bar"><span>DIA（Dow）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:42%;width:8%"></div></div><span class="down">-1.00%</span></div>
+    <div class="bar"><span>SPY</span><div class="track"><div class="mid"></div><div class="fill r" style="left:41.1%;width:8.9%"></div></div><span class="down">-1.11%</span></div>
+    <div class="bar"><span>QQQ</span><div class="track"><div class="mid"></div><div class="fill r" style="left:39%;width:11%"></div></div><span class="down">-1.37%</span></div>
+    <div class="bar"><span>JPM（金融）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:26.7%;width:23.3%"></div></div><span class="down">-2.91%</span></div>
+    <div class="bar"><span>半導體 ETF</span><div class="track"><div class="mid"></div><div class="fill r" style="left:26%;width:24%"></div></div><span class="down">&lt; -3%</span></div>
+    <div class="bar"><span>META（通訊）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:17.2%;width:32.8%"></div></div><span class="down">-4.10%</span></div>
+    <div class="bar"><span>INTC（半導體）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:9.1%;width:40.9%"></div></div><span class="down">-5.11%</span></div>
+    <div class="bar"><span>BMY（醫療）</span><div class="track"><div class="mid"></div><div class="fill r" style="left:0%;width:50%"></div></div><span class="down">-8.40%</span></div>
+  </div>
+  <div class="box">
+    <b>判斷：</b>最弱的是<b>半導體與大型成長股</b>，其次是<b>大型銀行</b>；相對抗跌的是<b>電力／公用事業</b>（CEG）與小盤。成長股弱於價值股，防禦股強於週期股，不過金融股這次是被網路安全疑慮拖累，不算典型的週期股殺跌。今天<b>沒有出現高切低</b>，資金是先撤出，而不是換到別的板塊。<br>
+    <b>主題群聚檢查：</b>生技／製藥有 ≥3 檔同向下跌 ≥5%（BMY、LYEL、IMNM、SLS、KURA、VNDA、SNDX），但每一檔都有自己的臨床或監管事件，屬於<b>個股催化的集中</b>，不是板塊輪動。XBI 當天的表現本次沒有查到，歸類以催化事件為準（見 S8.4）。半導體有 ≥3 檔跌約 5%（INTC、QCOM、TXN、MPWR、CRDO），半導體 ETF 同步跌逾 3%，屬於<b>板塊性賣壓</b>。
+  </div>
+</section>
+
+<section id="s6-style">
+  <h2>S6｜風格與市場寬度</h2>
+  <table>
+    <tr><th>ETF</th><th>當日漲跌幅</th><th>回答的問題</th></tr>
+    <tr><td>SMH</td><td>暫無可靠數據（iShares 半導體 ETF 跌逾 3%）</td><td>半導體<b>已經不是上漲主線，而是賣壓主線</b>：反彈時領漲，回落時也領跌</td></tr>
+    <tr><td>IGV</td><td>暫無可靠數據</td><td>DDOG +7.17%、ORCL +1.46%、NET 盤後 +4.36%。軟體個股有亮點，但沒有 ETF 數據可以證明是板塊性補漲</td></tr>
+    <tr><td>RSP</td><td>暫無可靠數據</td><td>Russell 2000（-0.97%）與 Dow（-1.01%）跌幅小於 Nasdaq 100（-1.37%），質性判斷等權重應該跑贏市值加權，<b>跌勢集中在權值股</b></td></tr>
+    <tr><td>IWM</td><td class="down">-0.89%～-0.91%</td><td>小盤相對抗跌，但上週大跌 4.57% 後已經沒有領漲動能</td></tr>
+  </table>
+  <ul>
+    <li><b>寬度判讀：</b>五大指數全數收黑。跌勢集中在大型科技、半導體與大型銀行；漲幅集中在個股事件（臨床數據、指數納入、併購消息），不是普遍上漲。</li>
+    <li>新聞中沒有找到漲跌家數或 52 週新高／新低的數據，略過。</li>
+    <li><b>結構：</b>上週四的普跌是全面去風險；今天則是「<b>指數權重股弱、中小盤與非科技類相對穩</b>」，接近「內部強科技弱」的格局，但因為小盤也收黑，強度不夠，不給這個標籤。</li>
+  </ul>
+</section>
+
+<section id="s7-leaders">
+  <h2>S7｜主線股追蹤</h2>
+  <h3>7.1 Magnificent 7</h3>
+  <table>
+    <tr><th>股票</th><th>漲跌幅</th><th>原因（有事才寫）</th></tr>
+    <tr><td>META</td><td class="down">-4.10%（$659.14）</td><td>七巨頭中跌最多；沒有找到具體催化消息</td></tr>
+    <tr><td>NVDA</td><td class="down">-3.07%（$123.62）</td><td>出口管制相關調查持續（Reuters），外界對執行長 Jensen Huang 的去留也有疑慮；股價距 10 月高點已跌近一半</td></tr>
+    <tr><td>MSFT</td><td class="down">-2.66%（$428.19）</td><td>跟著 AI 權值股一起被賣；沒有找到具體消息</td></tr>
+    <tr><td>AAPL</td><td class="down">-1.77%（$332.67）</td><td>—</td></tr>
+    <tr><td>GOOGL</td><td class="down">-0.84%（$266.59）</td><td>JPMorgan 將其列為 2027 年網路股首選之一（與 META、AMZN 並列）</td></tr>
+    <tr><td>AMZN</td><td class="up">+0.35%（$253.28）</td><td>JPMorgan 2027 首選名單之一</td></tr>
+    <tr><td>TSLA</td><td class="up">+3.84%（$362.57）</td><td>Austin 開設兩座 Robotaxi 專用充電站</td></tr>
+  </table>
+  <p><b>判斷：</b>七巨頭<b>沒有集體行動</b>，5 跌 2 漲。拖累指數的主要是 NVDA、MSFT、META 這三檔 AI capex 核心股；TSLA 走自己的 Robotaxi／Physical AI 敘事，AMZN 持平抗跌。換句話說，市場懲罰的是「AI 支出方與 GPU 供應方」，不是所有大型科技股。</p>
+  <div class="card bars">
+    <div class="note">七巨頭當日漲跌（每 1% 約等於 10% 條長）</div>
+    <div class="bar"><span>TSLA</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:38.4%"></div></div><span class="up">+3.84%</span></div>
+    <div class="bar"><span>AMZN</span><div class="track"><div class="mid"></div><div class="fill g" style="left:50%;width:3.5%"></div></div><span class="up">+0.35%</span></div>
+    <div class="bar"><span>GOOGL</span><div class="track"><div class="mid"></div><div class="fill r" style="left:41.6%;width:8.4%"></div></div><span class="down">-0.84%</span></div>
+    <div class="bar"><span>AAPL</span><div class="track"><div class="mid"></div><div class="fill r" style="left:32.3%;width:17.7%"></div></div><span class="down">-1.77%</span></div>
+    <div class="bar"><span>MSFT</span><div class="track"><div class="mid"></div><div class="fill r" style="left:23.4%;width:26.6%"></div></div><span class="down">-2.66%</span></div>
+    <div class="bar"><span>NVDA</span><div class="track"><div class="mid"></div><div class="fill r" style="left:19.3%;width:30.7%"></div></div><span class="down">-3.07%</span></div>
+    <div class="bar"><span>META</span><div class="track"><div class="mid"></div><div class="fill r" style="left:9%;width:41%"></div></div><span class="down">-4.10%</span></div>
+  </div>
+
+  <h3>7.2 記憶體主線</h3>
+  <ul>
+    <li><b>MU：</b>收盤 -2.26%，10:01 一度 +5.68%、13:03 仍有 +1.63%，<b>日內振幅約 8 個百分點</b>。週四（12/17）盤後公布 FQ1 財報，公司自己給的 non-GAAP EPS 指引是 $38.15 ± $1.00。</li>
+    <li><b>SK Hynix</b> +2.23%、<b>Samsung</b> -0.23%（亞洲盤）。SNDK、WDC、STX、DRAM ETF：暫無可靠數據。</li>
+    <li>DRAM／NAND 合約價：本日沒有找到 TrendForce 的新報價。</li>
+    <li><b>鈍化監測：⚠️ 訊號增強。</b>亞洲記憶體股反彈加上 MU 開高，最後都守不住，而且是在財報前 3 天。這表示市場不願在財報前持有，<b>利好已經推不動股價</b>。另外，韓國高資產投資人過去三個月淨賣出 6,400 億韓元的晶片股，與「循環頂點」的風險累積特徵一致。</li>
+  </ul>
+
+  <h3>7.3 AI 硬體核心</h3>
+  <ul>
+    <li><b>NVDA</b> -3.07%、<b>AMD</b> 約 -3%。AVGO、TSM、ARM：暫無可靠數據。</li>
+    <li>半導體設備：KLAC -4.79%、LRCX -4.21%、AMAT -4.07%；類比與網通：TXN -5.08%、MPWR -5.36%、CRDO -5.31%、QCOM -4.69%、INTC -5.11%。</li>
+    <li><b>擁擠度判斷：</b>賣壓從 GPU 擴散到設備、類比與互連，屬於<b>整個晶片鏈去槓桿</b>，資金沒有從 GPU 切到記憶體（MU 也跌）。唯一看得到的切換方向是 <b>AI 電力</b>（CEG +5.97%）與<b>AI 雲端軟體</b>（ORCL 財報、NET 大單）。</li>
+  </ul>
+
+  <h3>7.4 Rotation 代表股</h3>
+  <ul>
+    <li>CAT、GEV：暫無可靠數據。</li>
+    <li>其他實體經濟股：BA -5.44%（越南訂單沒能撐住股價）、DAL -4.51%，實體經濟股<b>沒有承接</b>從科技流出的資金。Great Rotation 目前<b>暫停</b>，資金以撤出為主。</li>
+  </ul>
+</section>
+
+<section id="s8-movers">
+  <h2>S8｜異動股與財報</h2>
+  <h3>8.1 當日重要異動</h3>
+  <table>
+    <tr><th>股票</th><th>漲跌幅</th><th>原因</th><th>對主線的含義</th></tr>
+    <tr><td>DDOG</td><td class="up">+7.17%</td><td>原因不明（來源只列為 S&amp;P 500 漲幅第一）</td><td>大盤跌時軟體觀測股逆勢大漲，可以留意軟體是否開始補漲</td></tr>
+    <tr><td>INCY</td><td class="up">+6.59%</td><td>原因不明</td><td>—</td></tr>
+    <tr><td>CEG</td><td class="up">+5.97%</td><td>沒有找到單一催化消息</td><td>AI 電力是今天唯一守得住的 AI 子題</td></tr>
+    <tr><td>PFG</td><td class="up">+5.92%</td><td>原因不明</td><td>—</td></tr>
+    <tr><td>BHF</td><td class="up">+9.89%</td><td>CFO 卸任，公司尋求出售</td><td>個股併購題材</td></tr>
+    <tr><td>ORKA</td><td class="up">+16.26%</td><td>ORKA-001 Phase 2a 第 52 週數據：89% 患者維持皮膚清除；2027Q1 啟動 Phase 3</td><td>生技個股催化</td></tr>
+    <tr><td>PRM</td><td class="up">+11.50%</td><td>12/16 起取代 Organon 納入 S&amp;P SmallCap 600</td><td>指數納入效應</td></tr>
+    <tr><td>BMY</td><td class="down">-8.40%</td><td>milvexian 的 Phase 3 中風試驗未達主要終點（ChartMill 寫 -10.07%，採用多數來源的 -8.40%）</td><td>大型藥廠管線風險</td></tr>
+    <tr><td>TTWO</td><td class="down">-7.13%</td><td>原因不明</td><td>—</td></tr>
+    <tr><td>CMG</td><td class="down">-5.80%</td><td>移除燒烤設備、推出 AI 食材預測系統</td><td>—</td></tr>
+    <tr><td>BA</td><td class="down">-5.44%</td><td>越南訂單利好沒能撐住股價</td><td>實體經濟股沒有承接資金</td></tr>
+    <tr><td>XPRO</td><td class="down">-12.21%</td><td>以 35 億美元基礎價收購 Baker Hughes 的海底與軟管業務</td><td>買方被懲罰</td></tr>
+    <tr><td>USAR</td><td class="down">-15.20%</td><td>以每股 $5.42 辦理約 3 億美元的直接增資</td><td>稀土題材股以增資收割估值</td></tr>
+    <tr><td>LYEL / IMNM / SLS / KURA / VNDA</td><td class="down">-15.68% / -14.75% / -14.52% / -11.57% / -10.65%</td><td>各自的臨床數據；VNDA 收到 FDA 完整回覆函（CRL）</td><td>生技事件密集（見 8.4）</td></tr>
+  </table>
+  <p class="note">LYEL、IMNM、SLS、KURA、VNDA、ORKA、BHF、PRM、USAR、XPRO 的市值沒有逐一查證是否超過 $2B，依「達到門檻就列入」的原則一併列出。小型股 BRVE +24.45%、IQM 約 +20% 的市值與原因未查證，沒有列入主表。</p>
+
+  <h3>8.2 昨夜財報</h3>
+  <table>
+    <tr><th>公司</th><th>是否 beat</th><th>指引</th><th>盤後反應</th><th>核心解讀</th></tr>
+    <tr><td>ORCL（FQ2）</td><td class="up">Beat：調整後 EPS $2.04 vs 預期 $1.89；營收 $221 億 vs 預期 $213.2 億</td><td>全年營收成長 36%–40%，雲端營收成長 75%–81%；下季 EPS $2.03–$2.11（共識 $2.03）。報導指公司表示 FY2030 前不會再做新的融資</td><td class="up">+1.3%～+5%（來源差異大；有報導指盤後初段 +4%，之後收斂到 +1.3%）；常規盤 +1.46%</td><td>OCI 營收 +146% 至 $100 億，雲端營收 +80% 至 $143 億。但資本支出 $308 億，自由現金流 <b>-$244 億</b>，RPO 小降至 $6,380 億。成長確實存在，但燒錢的速度正是市場擔心的「AI 融資」問題。盤後漲幅收斂，代表市場買帳的程度有限</td></tr>
+  </table>
+
+  <h3>8.3 未來 1–3 日重要財報與事件</h3>
+  <table>
+    <tr><th>日期（美東）</th><th>公司 / 事件</th><th>關注點</th><th>可能影響板塊</th></tr>
+    <tr><td>12/15 08:30</td><td>11 月 PPI</td><td>上週核心 CPI 年增 2.9% 之後，PPI 會影響 1 月升息概率</td><td>全市場、利率敏感股</td></tr>
+    <tr><td>12/15</td><td>Pfizer 2027 全年指引；Kodiak（KOD）PEAK Phase 3 數據；Kura 說明會</td><td>製藥指引、生技事件</td><td>醫療保健</td></tr>
+    <tr><td>12/15 前後</td><td>GIS、HEI、TTC、NDSN 財報</td><td>必需消費與工業的需求狀況</td><td>必需消費、工業</td></tr>
+    <tr><td>12/16</td><td>FDX 財報；PRM 納入 SmallCap 600 生效</td><td>運輸與全球景氣的領先指標</td><td>運輸、工業</td></tr>
+    <tr><td>12/17 盤後</td><td><b>MU FQ1 財報</b></td><td>能否達到 non-GAAP EPS $38.15 ± $1 的指引、HBM 與合約價展望、capex</td><td>記憶體、半導體、亞洲盤（Samsung／SK Hynix）</td></tr>
+  </table>
+
+  <h3>8.4 異常資金雷達</h3>
+  <table>
+    <tr><th>主題 / 群聚</th><th>代表股與漲跌幅</th><th>子產業 ETF 表現</th><th>類型</th><th>解讀</th></tr>
+    <tr><td>生技臨床數據密集</td><td>ORKA +16.26%、CRMD +6.59%、INCY +6.59%；LYEL -15.68%、IMNM -14.75%、SLS -14.52%、KURA -11.57%、VNDA -10.65%、BMY -8.40%、SNDX -7.65%</td><td>XBI：本次未查</td><td><b>個股催化</b></td><td>漲跌方向不一致，每一檔都對應自己的數據或監管事件（12 月是醫學會議密集期），不是資金一起流入或流出生技</td></tr>
+    <tr><td>晶片鏈全面下跌</td><td>MPWR -5.36%、CRDO -5.31%、INTC -5.11%、TXN -5.08%、KLAC -4.79%、QCOM -4.69%</td><td>iShares 半導體 ETF 跌逾 3%</td><td><b>板塊輪動（流出）</b></td><td>ETF 同步下跌，屬於板塊層級的資金撤出</td></tr>
+    <tr><td>AI 雲端／基礎設施合約</td><td>NET 盤後 +4.36%（與 AI 公司簽約逾 86 億美元）、ORCL 盤後上漲</td><td>—</td><td><b>個股催化</b></td><td>AI 需求端的訂單仍在擴大，與「融資端」的疑慮形成對比</td></tr>
+  </table>
+  <p class="note">期權異常數據本次沒有搜尋。</p>
+</section>
+
+<section id="s9-playbook">
+  <h2>S9｜輪動判斷與明日 Playbook</h2>
+  <h3>9.1 明確回答</h3>
+  <ul>
+    <li><b>今天資金主要流入：</b>AI 電力（CEG）、少數個股事件（DDOG、TSLA、生技利好股）、美債（10Y 下降）、美元。</li>
+    <li><b>今天資金主要流出：</b>半導體全鏈、AI capex 權值股（NVDA、MSFT、META）、大型銀行、貴金屬、加密資產。</li>
+    <li><b>AI 主線（硬體＋記憶體）是否健康？</b>否。反彈第一天就被賣掉，NVDA 距高點跌近一半，MU 在財報前翻黑；AI 硬體目前處於<b>修正趨勢</b>。</li>
+    <li><b>半導體 vs 軟體：</b>軟體個股（ORCL、NET、DDOG）的相對強度有改善，但沒有 IGV 數據可以確認是板塊性補漲。</li>
+    <li><b>小盤與實體經濟：</b>小盤抗跌但仍收黑，BA、DAL、CAT 系沒有承接資金。<b>Great Rotation 暫停，也沒有回流科技</b>，屬於全面降低曝險。</li>
+    <li><b>當前更像：階段性頂部之後的修正延續</b>（S&amp;P 500 距 10 月高點約 -10%，QQQ 上週五距紀錄高點 -15.7%）。在出現能收在日高的反彈之前，都不能算止跌。</li>
+  </ul>
+  <h3>9.2 明日觀察清單</h3>
+  <ul>
+    <li><b>宏觀：</b>11 月 PPI（台北時間 21:30）；10Y 能否守在 4.85% 以下；Fed 官員是否繼續放鷹（Musalem 已表示要再升息）；DXY 能否突破 106。</li>
+    <li><b>亞洲盤先行指標：</b>SK Hynix 能否延續 +2.23% 的反彈、Samsung 外資是否繼續賣超；Kospi 能否守住 5,100。</li>
+    <li><b>大盤：</b>S&amp;P 500 能否收復 7,000 整數關卡（今天盤中高點 7,126.60 是短線壓力）；Nasdaq 100 能否收復 26,000；半導體 ETF 能否止跌並強於 QQQ。新聞中沒有分析師提出的具體支撐位，本報告不自行計算。</li>
+    <li><b>個股：</b>
+      <ul>
+        <li><b>ORCL</b>：盤後漲幅能否在常規盤保持，這是 AI 雲端需求的晴雨表。</li>
+        <li><b>MU</b>：財報前兩天的走勢；今天的日內振幅約 8 個百分點，留意是否繼續有人在財報前減碼。</li>
+        <li><b>NVDA</b>：$123.62 附近，出口管制調查有沒有新消息。</li>
+        <li><b>NET</b>：86 億美元 AI 合約之後，常規盤能否延續盤後漲幅。</li>
+        <li><b>JPM</b>：網路安全疑慮有沒有具體事件，還是只是情緒。</li>
+        <li><b>CEG</b>：AI 電力能否延續逆勢強勢。</li>
+        <li><b>BMY</b>：大跌之後有沒有分析師下調評等。</li>
+        <li><b>FDX</b>（週三財報）：全球景氣的領先指標。</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<section id="s10-risk">
+  <h2>S10｜風險提示與最終結論</h2>
+  <h3>10.1 風險等級表</h3>
+  <table>
+    <tr><th>風險維度</th><th>當前狀態</th><th>等級</th></tr>
+    <tr><td>宏觀利率（升息風險）</td><td>Fed 已升息至 4.00%–4.25%；1 月再升息概率約 70%–76%（12/10–11）；官員持續放鷹</td><td class="down">高</td></tr>
+    <tr><td>記憶體循環反轉</td><td>MU 在財報前翻黑；韓國高資產投資人三個月淨賣出晶片股；Samsung／SK Hynix 在 Kospi 的權重降到 7 個月低點</td><td class="down">中高</td></tr>
+    <tr><td>AI capex 持續性</td><td>Nscale 暫停資料中心；ORCL 自由現金流 -$244 億；但 ORCL、NET 的需求端數據仍然強勁</td><td class="down">高</td></tr>
+    <tr><td>地緣 / 油價</td><td>Brent 約 $85 持穩，市場預期 2027 年供給過剩；當天沒有重大地緣事件</td><td>低</td></tr>
+    <tr><td>中美科技戰</td><td>NVDA 出口管制調查持續</td><td class="down">中高</td></tr>
+    <tr><td>市場寬度惡化</td><td>五大指數全數收黑，但跌勢集中在權值股，小盤相對抗跌</td><td>中</td></tr>
+    <tr><td>財報風險</td><td>MU（12/17）是記憶體主線的關鍵驗證；FDX 反映景氣</td><td class="down">中高</td></tr>
+  </table>
+  <p><b>當前最需警惕的前 3 項風險：</b>① 升息循環延續（PPI 若偏熱，1 月升息幾乎成定局）；② AI 基礎建設的融資缺口擴大（從 Nscale 延伸到其他 neocloud）；③ MU 財報「好消息出盡」，帶動記憶體主線正式反轉。</p>
+
+  <h3>10.2 最終結論</h3>
+  <ul>
+    <li><b>今日市場結論：</b>上週四大跌之後的第一次反彈在午盤就失敗，晶片股與銀行股帶頭翻黑，S&amp;P 500 跌破 7,000、12 月至今 -4.9%。殖利率下降也沒有救到科技股，說明壓力主要來自 AI 融資與晶片監管這類個別風險，而不只是利率。Oracle 盤後優於預期的財報是唯一的正面變數，但它的燒錢程度同時也證實了市場的擔憂。</li>
+    <li><b>當前市場階段：</b><b>風險偏好下降</b>（偏向健康回調轉為修正）。</li>
+    <li><b>操作傾向（中性觀察，不構成投資建議）：</b>不適合追高。反彈失敗的格局下，比較適合<b>控制倉位、等催化</b>（PPI、MU 財報）。可以關注的方向是 AI 電力與有訂單證據的 AI 雲端軟體；需要謹慎的是半導體設備、類比晶片、大型銀行，以及財報前的記憶體股。</li>
+  </ul>
+  <div class="box">
+    <b>明天最值得關注的 5 個信號（盤中可驗證）：</b>
+    <ol>
+      <li>PPI 公布後，10Y 是否升回 4.90% 以上（若升回，科技股會承受第二波壓力）</li>
+      <li>S&amp;P 500 能否收在 7,000 之上；如果再次高開低走、收在日低附近，代表空頭格局延續</li>
+      <li>ORCL 常規盤能否收在盤後價位之上；這是 AI 雲端需求能否撐住情緒的直接測試</li>
+      <li>MU 能否在財報前站回 12/14 開盤的高點區域；如果持續走低，表示資金在財報前撤離</li>
+      <li>JPM、BAC 是否止跌；如果網路安全疑慮出現具體事件，金融股可能出現第二段下跌</li>
+    </ol>
+  </div>
+  <p class="note">本報告為中性市場觀察，不構成任何投資建議。所有數據來自公開搜尋結果，來源之間有差異的地方已在文中註明；標示「暫無可靠數據」的項目是因為搜尋不到可信的當日數值，所以留白。</p>
+</section>
+
+<div class="foot">© 本報告由 超中毒（@oiiax88）製作，分享請註明出處</div>
+</div>
+</body>
+</html>
